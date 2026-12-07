@@ -13,7 +13,7 @@
       "id": "ponytail",
       "repository": "https://github.com/DietrichGebert/ponytail.git",
       "trackedRef": "main",
-      "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
       "license": {
         "spdx": "MIT",
         "sourcePath": "LICENSE",
@@ -40,7 +40,7 @@
       "id": "mattpocock-skills",
       "repository": "https://github.com/mattpocock/skills.git",
       "trackedRef": "main",
-      "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "license": {
         "spdx": "MIT",
         "sourcePath": "LICENSE",
@@ -50,7 +50,7 @@
         {
           "name": "code-review",
           "sourcePath": "skills/engineering/code-review",
-          "hash": "sha256:2b572b99b08b39625a0e61341ecbaf52c5605daf3eb0d51b26d3fce65c90b177",
+          "hash": "sha256:a4a5516b44735fd482665b40f0741aab935d847738920c31e9f97318938c5e6d",
           "dependencies": [],
           "agents": [
             "codex",
@@ -94,7 +94,7 @@
         {
           "name": "grilling",
           "sourcePath": "skills/productivity/grilling",
-          "hash": "sha256:0e6c97eab5e0b777119641984f18fc1a44e785c228367ee529408f6acf1dc2b5",
+          "hash": "sha256:e724a204506ad2814d1b896ff8edb90bf89578a0e34a0766dbe596825432f00d",
           "dependencies": [],
           "agents": [
             "codex",
@@ -108,7 +108,7 @@
         {
           "name": "handoff",
           "sourcePath": "skills/productivity/handoff",
-          "hash": "sha256:d8fd5d06fdb9d7d084a887d6fdce61269c046232a4c855e3361f644cc0661c44",
+          "hash": "sha256:caffcac19f2bfef98ddcb9ecb78624c9c423f62870f0b13de22af1810cebb073",
           "dependencies": [],
           "agents": [
             "codex",
@@ -167,7 +167,7 @@
       "id": "ui-ux-pro-max-skill",
       "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
       "trackedRef": "main",
-      "commit": "6ae86f61f520d6ca229d2f40e070410638c908c5",
+      "commit": "ad81b313fe9708039bde40a286605540bab736e9",
       "discoveryPath": ".claude/skills",
       "license": {
         "spdx": "MIT",
@@ -192,7 +192,7 @@
         {
           "name": "brand",
           "sourcePath": ".claude/skills/brand",
-          "hash": "sha256:fd37ef9fa1ff11112c7d0fc8e77dfd9f88e0125c14a849f8646aed9ffda4ce6a",
+          "hash": "sha256:2d19286914152f0493bf68a6ea08263caa83caf6bf580347002dc235f79796b9",
           "dependencies": [],
           "agents": [
             "codex",
@@ -206,7 +206,7 @@
         {
           "name": "design",
           "sourcePath": ".claude/skills/design",
-          "hash": "sha256:c58d4833154a3f65237fc9528cd369b0e022f315e7cb96b5abc785f5855f3dca",
+          "hash": "sha256:ba72417e6ffb1c10e57a068a0ea16939114dd7cc8613919d9b296d4fcfd7b79f",
           "dependencies": [],
           "agents": [
             "codex",
@@ -220,7 +220,7 @@
         {
           "name": "design-system",
           "sourcePath": ".claude/skills/design-system",
-          "hash": "sha256:cafda8a21c3ed45748220b56b034e097e98669b5498cd984d56be1a88dac6f8a",
+          "hash": "sha256:1709fd7151ecd0bccce028b773c47b294b70aed6fef4d4bd33cce4d21ed1b6b1",
           "dependencies": [],
           "agents": [
             "codex",
@@ -248,7 +248,7 @@
         {
           "name": "ui-styling",
           "sourcePath": ".claude/skills/ui-styling",
-          "hash": "sha256:5db116f1e56b1a020fb5b7fc0932f626f6648638b3546562f37b51cf14d2900c",
+          "hash": "sha256:de0e01df8cc774144d285df55438899bd0ccca8df2372bdfdd55617d24057eec",
           "dependencies": [],
           "agents": [
             "codex",
@@ -262,7 +262,7 @@
         {
           "name": "ui-ux-pro-max",
           "sourcePath": ".claude/skills/ui-ux-pro-max",
-          "hash": "sha256:c79476072a1f2b63e6e92a858fa74dd46503a8ae8836b92200edbf1fda64cad1",
+          "hash": "sha256:2329e1a58fb9b07fe0e78419290988ed5f5acf0453929067371e3be6455f8886",
           "dependencies": [],
           "agents": [
             "codex",
@@ -279,7 +279,7 @@
       "id": "anthropics-skills",
       "repository": "https://github.com/anthropics/skills.git",
       "trackedRef": "main",
-      "commit": "2c5958ecac7cee2b583967a2c4981d0f4a75c579",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "license": {
         "spdx": "Apache-2.0",
         "sourcePath": "skills/academy-guide/LICENSE.txt",
@@ -359,7 +359,7 @@
         {
           "name": "docx",
           "sourcePath": "skills/docx",
-          "hash": "sha256:9faf0575f44d6df01beb04a848cf1b6ed63ba408f87164545b6e672054987dfd",
+          "hash": "sha256:a6002e9a3e8650ecedc46e438a73967a937ecd7e209b00b0c649434ad7b0ca07",
           "dependencies": [],
           "agents": [
             "codex",
@@ -415,7 +415,7 @@
         {
           "name": "pdf",
           "sourcePath": "skills/pdf",
-          "hash": "sha256:a7beb9828ef25a50d8eba95e3ddc1a661c1c930ac40faa27dcd2c687b9e2abf9",
+          "hash": "sha256:b78dfe5bf445db3c1cb8ee19d586192821e59f70b9bee0075fe8319b38b555e9",
           "dependencies": [],
           "agents": [
             "codex",
@@ -429,7 +429,7 @@
         {
           "name": "pptx",
           "sourcePath": "skills/pptx",
-          "hash": "sha256:455fd9fc8063027776c91193839e3152ade36668edbd2441ff48dbeb502adce8",
+          "hash": "sha256:c70bdd3fe7ea3f884b2ddf529ad6e5b119c3bfb56a5ae02f8e14f302809ee814",
           "dependencies": [],
           "agents": [
             "codex",
@@ -513,7 +513,7 @@
         {
           "name": "xlsx",
           "sourcePath": "skills/xlsx",
-          "hash": "sha256:56cf1033aea2ede32c1503745d0c9daebecffff670ed9349427d40539e5dab0c",
+          "hash": "sha256:b5c3477c040b10fdcb03a2b8e5992ac251b0480aa655bf8dd0d7e7253b6fee77",
           "dependencies": [],
           "agents": [
             "codex",
